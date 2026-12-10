@@ -16,7 +16,7 @@ if [[ -x /usr/bin/starship && -e ~/.config/starship.toml ]]; then
   eval "$(starship init bash)"
 fi
 
-export EDITOR="featherpad"
+export EDITOR="kate --block"
 
 # start using keychain
 #
