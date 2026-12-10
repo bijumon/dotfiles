@@ -1,3 +1,3 @@
 # Ignore specific files or globs
-README.md
+Readme.md
 *.bak
