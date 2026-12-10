@@ -39,3 +39,6 @@ alias tgs="git status"
 # 
 # lazyui() { NVIM_APPNAME="lazyvim" neovide "$@"; }
 # 
+
+alias open=xdg-open
+alias dnf="sudo dnf"
